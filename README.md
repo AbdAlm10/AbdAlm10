@@ -1,46 +1,59 @@
-<div align="center">
+<div dir="rtl">
 
-# Hi 👋, I'm Abdulrahman
-### A Front-End developer (web - mobile)
-### Aleppo university (IT 2028)
+# أهلاً، أنا عبد الرحمن 👋
 
-</div>
+**بعمل تطبيقات ومواقع عربية بسيطة.** مطوّر واجهات ويب وموبايل، وطالب هندسة معلوماتية بجامعة حلب (2028).
 
-## 🛠️ Tech Stack
-
-<h3>Languages & Tools</h3>
+## مشاريعي
 
 <table>
   <tr>
-    <td><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /></td>
-    <td><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /></td>
-    <td><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" /></td>
-    <td><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" /></td>
-    <td><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" /></td>
-    <td><img src="https://skillicons.dev/icons?i=react&theme=light" width="48" height="48" alt="React Native" /></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" /></td>
-    <td><img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="Android" /></td>
+    <td width="50%" align="center">
+      <a href="https://github.com/AbdAlm10/aqary-showcase"><img src="https://raw.githubusercontent.com/AbdAlm10/aqary-showcase/main/docs/images/cover.webp" alt="عقاري: منصة عقارات سوريا" width="100%"></a><br>
+      <b>عقاري</b><br><sub>منصة عقارات سوريا</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/AbdAlm10/dukkan-showcase"><img src="https://raw.githubusercontent.com/AbdAlm10/dukkan-showcase/main/docs/images/cover.webp" alt="دكّان: متجر لكل تاجر برابط واحد" width="100%"></a><br>
+      <b>دكّان</b><br><sub>متجر لكل تاجر برابط واحد</sub>
+    </td>
   </tr>
   <tr>
-    <td><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" /></td>
-    <td><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" /></td>
-    <td><img src="https://skillicons.dev/icons?i=sass" width="48" height="48" alt="Sass" /></td>
-    <td><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" /></td>
-    <td><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" /></td>
-    <td><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /></td>
-    <td><img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" /></td>
+    <td width="50%" align="center">
+      <a href="https://github.com/AbdAlm10/AOcr-simple"><img src="https://raw.githubusercontent.com/AbdAlm10/AOcr-simple/main/docs/images/cover.webp" alt="يُراع: من ورقة إلى نص، على جهازك" width="100%"></a><br>
+      <b>يُراع</b><br><sub>من ورقة إلى نص، على جهازك</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/AbdAlm10/tactile"><img src="https://raw.githubusercontent.com/AbdAlm10/tactile/main/docs/images/cover.webp" alt="Tactile: عدّل تطبيقك بالكبس عليه" width="100%"></a><br>
+      <b>Tactile</b><br><sub>عدّل تطبيقك بالكبس عليه</sub>
+    </td>
   </tr>
 </table>
 
-## 🚀 About Me
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/AbdAlm10/lahn"><img src="https://raw.githubusercontent.com/AbdAlm10/lahn/main/docs/images/cover.webp" alt="لحن: مشغّل من يوتيوب" width="100%"></a><br>
+      <b>لحن</b><br><sub>مشغّل من يوتيوب</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/AbdAlm10/game-hub-2025"><img src="https://raw.githubusercontent.com/AbdAlm10/game-hub-2025/main/docs/images/cover.webp" alt="Game Hub: استكشاف الألعاب" width="100%"></a><br>
+      <b>Game Hub</b><br><sub>استكشاف الألعاب</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/AbdAlm10/Tasty-restaurant"><img src="https://raw.githubusercontent.com/AbdAlm10/Tasty-restaurant/main/docs/images/cover.webp" alt="Tasty: موقع مطعم" width="100%"></a><br>
+      <b>Tasty</b><br><sub>موقع مطعم</sub>
+    </td>
+  </tr>
+</table>
 
-![Profile Views](https://komarev.com/ghpvc/?username=AbdAlm10&color=green)  
-I am passionate about continuous learning, exploring new tools, and embracing ongoing challenges. I thrive in collaborative environments and value teamwork. Dedication and growth are my guiding principles , I like the idea of creating a business based on programming.
+**من أيام السنة الأولى:** [خريطة سوريا](https://github.com/AbdAlm10/syrian-map) · [مركز الألعاب](https://github.com/AbdAlm10/game-center)
 
-## 🌐 Connect with Me
+## بشتغل بـ
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abdalm10/)&nbsp;&nbsp;&nbsp;[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/AbdAlmSY)
+<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,sass,bootstrap,androidstudio,java,cpp,git,postman&perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind, HTML, CSS, Sass, Bootstrap, Android, Java, C++, Git, Postman"></p>
 
-### 🎯 "Code is like humor. When you have to explain it, it's bad." – Cory House
+## تواصل معي
 
-**Thank you for visiting my profile! 😊**
+[إنستغرام](https://www.instagram.com/abdalm10/) · [فيسبوك](https://www.facebook.com/AbdAlmSY)
+
+</div>
