@@ -2,7 +2,7 @@
 
 # أهلاً، أنا عبد الرحمن 👋
 
-**بعمل تطبيقات ومواقع عربية ** مطوّر برمجيات متكاملة ، وطالب هندسة معلوماتية بجامعة حلب (2028).
+**بعمل تطبيقات ومواقع عربية.** مطوّر برمجيات متكاملة، وطالب هندسة معلوماتية بجامعة حلب (2028).
 
 ## مشاريعي
 
@@ -19,6 +19,16 @@
   </tr>
   <tr>
     <td width="50%" align="center">
+      <a href="https://github.com/AbdAlm10/sawt-showcase"><img src="https://raw.githubusercontent.com/AbdAlm10/sawt-showcase/main/docs/images/cover.webp" alt="صوت: احكي، والنص بينكتب محل المؤشّر" width="100%"></a><br>
+      <b>صوت</b><br><sub>احكي، والنص بينكتب محل المؤشّر</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/AbdAlm10/lahn"><img src="https://raw.githubusercontent.com/AbdAlm10/lahn/main/docs/images/cover.webp" alt="صدى: الأغنية بتضوّي الشاشة كلها" width="100%"></a><br>
+      <b>صدى</b><br><sub>الأغنية بتضوّي الشاشة كلها</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
       <a href="https://github.com/AbdAlm10/AOcr-simple"><img src="https://raw.githubusercontent.com/AbdAlm10/AOcr-simple/main/docs/images/cover.webp" alt="يُراع: من ورقة إلى نص، على جهازك" width="100%"></a><br>
       <b>يُراع</b><br><sub>من ورقة إلى نص، على جهازك</sub>
     </td>
@@ -27,19 +37,12 @@
       <b>Tactile</b><br><sub>عدّل تطبيقك بالكبس عليه</sub>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="33%" align="center">
-      <a href="https://github.com/AbdAlm10/lahn"><img src="https://raw.githubusercontent.com/AbdAlm10/lahn/main/docs/images/cover.webp" alt="لحن: مشغّل من يوتيوب" width="100%"></a><br>
-      <b>لحن</b><br><sub>مشغّل من يوتيوب</sub>
-    </td>
-    <td width="33%" align="center">
+    <td width="50%" align="center">
       <a href="https://github.com/AbdAlm10/game-hub-2025"><img src="https://raw.githubusercontent.com/AbdAlm10/game-hub-2025/main/docs/images/cover.webp" alt="Game Hub: استكشاف الألعاب" width="100%"></a><br>
       <b>Game Hub</b><br><sub>استكشاف الألعاب</sub>
     </td>
-    <td width="33%" align="center">
+    <td width="50%" align="center">
       <a href="https://github.com/AbdAlm10/Tasty-restaurant"><img src="https://raw.githubusercontent.com/AbdAlm10/Tasty-restaurant/main/docs/images/cover.webp" alt="Tasty: موقع مطعم" width="100%"></a><br>
       <b>Tasty</b><br><sub>موقع مطعم</sub>
     </td>
