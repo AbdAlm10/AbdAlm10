@@ -20,7 +20,7 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/AbdAlm10/sawt-showcase"><img src="https://raw.githubusercontent.com/AbdAlm10/sawt-showcase/main/docs/images/cover.webp" alt="صوت: احكي، والنص بينكتب محل المؤشّر" width="100%"></a><br>
-      <b>صوت</b><br><sub>احكي، والنص بينكتب محل المؤشّر</sub>
+      <b>صوت</b><br><sub>احكي، والنص بينكتب محل المؤشّر · <a href="https://github.com/AbdAlm10/sawt">الكود</a></sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/AbdAlm10/lahn"><img src="https://raw.githubusercontent.com/AbdAlm10/lahn/main/docs/images/cover.webp" alt="صدى: الأغنية بتضوّي الشاشة كلها" width="100%"></a><br>
@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/AbdAlm10/AOcr-simple"><img src="https://raw.githubusercontent.com/AbdAlm10/AOcr-simple/main/docs/images/cover.webp" alt="يُراع: من ورقة إلى نص، على جهازك" width="100%"></a><br>
+      <a href="https://github.com/AbdAlm10/yura-showcase"><img src="https://raw.githubusercontent.com/AbdAlm10/yura-showcase/main/docs/images/cover.webp" alt="يُراع: من ورقة إلى نص، على جهازك" width="100%"></a><br>
       <b>يُراع</b><br><sub>من ورقة إلى نص، على جهازك</sub>
     </td>
     <td width="50%" align="center">
