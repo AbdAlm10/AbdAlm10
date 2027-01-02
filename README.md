@@ -29,21 +29,27 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/AbdAlm10/yura-showcase"><img src="https://raw.githubusercontent.com/AbdAlm10/yura-showcase/main/docs/images/cover.webp" alt="يُراع: من ورقة إلى نص، على جهازك" width="100%"></a><br>
-      <b>يُراع</b><br><sub>من ورقة إلى نص، على جهازك</sub>
+      <a href="https://github.com/AbdAlm10/miftah"><img src="https://raw.githubusercontent.com/AbdAlm10/miftah/main/docs/images/cover.webp" alt="مفتاح: طلع الكلام إنجليزي؟ كبسة وبيرجع عربي" width="100%"></a><br>
+      <b>مفتاح</b><br><sub>طلع الكلام إنجليزي؟ كبسة وبيرجع عربي</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/AbdAlm10/tactile"><img src="https://raw.githubusercontent.com/AbdAlm10/tactile/main/docs/images/cover.webp" alt="Tactile: عدّل تطبيقك بالكبس عليه" width="100%"></a><br>
-      <b>Tactile</b><br><sub>عدّل تطبيقك بالكبس عليه</sub>
+      <a href="https://github.com/AbdAlm10/yura-showcase"><img src="https://raw.githubusercontent.com/AbdAlm10/yura-showcase/main/docs/images/cover.webp" alt="يُراع: من ورقة إلى نص، على جهازك" width="100%"></a><br>
+      <b>يُراع</b><br><sub>من ورقة إلى نص، على جهازك</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
+      <a href="https://github.com/AbdAlm10/tactile"><img src="https://raw.githubusercontent.com/AbdAlm10/tactile/main/docs/images/cover.webp" alt="Tactile: عدّل تطبيقك بالكبس عليه" width="100%"></a><br>
+      <b>Tactile</b><br><sub>عدّل تطبيقك بالكبس عليه</sub>
+    </td>
+    <td width="50%" align="center">
       <a href="https://github.com/AbdAlm10/game-hub-2025"><img src="https://raw.githubusercontent.com/AbdAlm10/game-hub-2025/main/docs/images/cover.webp" alt="Game Hub: استكشاف الألعاب" width="100%"></a><br>
       <b>Game Hub</b><br><sub>استكشاف الألعاب</sub>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/AbdAlm10/Tasty-restaurant"><img src="https://raw.githubusercontent.com/AbdAlm10/Tasty-restaurant/main/docs/images/cover.webp" alt="Tasty: موقع مطعم" width="100%"></a><br>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/AbdAlm10/Tasty-restaurant"><img src="https://raw.githubusercontent.com/AbdAlm10/Tasty-restaurant/main/docs/images/cover.webp" alt="Tasty: موقع مطعم" width="50%"></a><br>
       <b>Tasty</b><br><sub>موقع مطعم</sub>
     </td>
   </tr>
